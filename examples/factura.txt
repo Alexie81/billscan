@@ -1,0 +1,13 @@
+EXEMPLU DISTRIBUTION SRL
+CUI: RO12345678
+
+FACTURA GT000125
+Data: 03.12.2026
+
+Anvelopa Xiaomi 10 inch
+Cantitate: 5
+Pret unitar: 100 lei
+
+Total fara TVA: 500 lei
+TVA: 105 lei
+Total: 605 lei

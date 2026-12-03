@@ -1,0 +1,25 @@
+{
+  "name": "billscan",
+  "version": "0.0.1",
+  "description": "BillScan is a local-first, AI-powered desktop application designed for intelligent invoice recognition, data extraction, validation, and structured JSON export. Built to learn from verified user corrections and integrate seamlessly with accounting, ERP, and CRM systems.",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexie81/billscan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alexie81/billscan/issues"
+  },
+  "homepage": "https://github.com/Alexie81/billscan#readme",
+  "type": "module",
+  "exports": "./src/index.js",
+  "dependencies": {
+    "pdfjs-dist": "^5.5.207"
+  }
+}
