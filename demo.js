@@ -6,13 +6,12 @@ const result = await scanner.scan(
     "./examples/factura.pdf"
 );
 
-console.log("Pagini:", result.pages.length);
+const page = result.pages[1];
 
-console.log(
-    JSON.stringify(result.invoice, null, 4)
-);
-
-console.log(
-    "Warnings:",
-    result.assemblyWarnings
+console.table(
+    result.pages.map(page => ({
+        page: page.pageNumber,
+        type: page.classification.type,
+        evidence: page.classification.evidence.join(", ")
+    }))
 );

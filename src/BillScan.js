@@ -5,6 +5,7 @@ import { ProductExtractor } from "./engine/ProductExtractor.js";
 import { PartyExtractor } from "./engine/PartyExtractor.js";
 import { InvoiceExtractor } from "./engine/InvoiceExtractor.js";
 import { DocumentAssembler } from "./engine/DocumentAssembler.js";
+import { PageClassifier } from "./engine/PageClassifier.js";
 
 export class BillScan {
 
@@ -17,6 +18,7 @@ export class BillScan {
         this.partyExtractor = new PartyExtractor();
         this.invoiceExtractor = new InvoiceExtractor();
         this.documentAssembler = new DocumentAssembler();
+        this.pageClassifier = new PageClassifier();
     }
 
     async scan(filePath) {
@@ -34,6 +36,7 @@ export class BillScan {
 
             layout.parties = this.partyExtractor.extract(layout);
             layout.invoice = this.invoiceExtractor.extract(layout);
+            layout.classification = this.pageClassifier.classify(layout);
 
             return layout;
 
